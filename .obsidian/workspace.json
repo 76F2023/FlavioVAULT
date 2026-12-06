@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Análise de Sistemas/Meu SAAS/Anti-Gravity.md",
+                "file": "Pessoal/Atividade Física/Treino de 15 minutos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Anti-Gravity"
+              "title": "Treino de 15 minutos"
             }
           }
         ]
@@ -168,13 +168,25 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Análise de Sistemas/Meu SAAS/Anti-Gravity.md",
+                "file": "Pessoal/Atividade Física/Treino de 15 minutos.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Sumário"
+            }
+          },
+          {
+            "id": "5c81d5a924c4d61b",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Pessoal/Atividade Física/Treino de 15 minutos.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Notas de rodapé"
             }
           }
         ],
@@ -198,6 +210,14 @@
   },
   "active": "bb7688f6d50d2b46",
   "lastOpenFiles": [
+    "Pessoal/Atividade Física/Carlos Klein.md",
+    "Pessoal/Atividade Física/Treino de 15 minutos.md",
+    "Pessoal/Saúde/TESTOSTERONA.md",
+    "Pessoal/Saúde",
+    "Pessoal/Saúde/EXAMES.md",
+    "Pessoal/Atividade Física/TREINAMENTO.md",
+    "Pessoal/Atividade Física",
+    "Análise de Sistemas/Meu SAAS/Anti-Gravity.md",
     "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/2-Carreira e Mercado de Trabalho/Gestão do Tempo.md",
     "Pos_Full_Stack/Trilha Full Stack.md",
     "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/2-Carreira e Mercado de Trabalho/Como dizer Não.md",
@@ -222,18 +242,10 @@
     "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/8-Qualidade e Testes de Software",
     "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/7-Práticas DevOps",
     "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/6-Desenvolvimento Ágil",
-    "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/5-Frameworks Front End",
-    "Pos_Full_Stack/🎓 Pós Graduação Full Stack/01 - Disciplinas/4-Gestão da Inovação",
     "Análise de Sistemas/Meu SAAS/Prompt Mini SAAS.md",
-    "Análise de Sistemas/Meu SAAS/Anti-Gravity.md",
     "Análise de Sistemas/Projeto de Software/Cronograma de projeto.md",
     "Análise de Sistemas/Projeto de Software/Gestão de Riscos.md",
     "Análise de Sistemas/Projeto de Software/Coesão e Acoplamento - MVC.md",
-    "Análise de Sistemas/Projeto de Software/Engenharia de Software.md",
-    "Engenharia/Pós em Seg. do Trabalho/Filtro HEPA.md",
-    "Engenharia/Pós em Seg. do Trabalho/Gerenciamento de Riscos.md",
-    "Engenharia/NRs/NR-04.md",
-    "Engenharia/Engenharia..md",
     "ProdutividadeIntegrada.canvas",
     "Produtividade.canvas",
     "Conhecimentos Gerais/PARA Diretórios.canvas",
